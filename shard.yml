@@ -1,0 +1,10 @@
+name: ara4621
+version: 0.1.0
+authors:
+  - allyxzs
+description: "3D Printing Organizer — 3d printing organizer with cards, collections, records and shared responsibilities (ARA 4621, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4621:
+    main: src/main.cr

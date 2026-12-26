@@ -1,0 +1,33 @@
+{
+ "n": 4621,
+ "name": "3D Printing Organizer",
+ "function": "3d printing organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffadad",
+ "layout": "bench",
+ "port": 46210,
+ "defaults": [
+  24.0,
+  6.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  18.0,
+  1.8,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (printed parts)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 18 L96 38 V82 L60 102 L24 82 V38 Z\" fill=\"none\" stroke=\"#ffadad\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M24 38 L60 58 L96 38 M60 58 V102\" fill=\"none\" stroke=\"#ffadad\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
